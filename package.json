@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "15.1.5",
+    "next": "15.1.11",
     "openai": "^4.79.3",
     "react": "^19.0.0",
     "react-chatbot-kit": "^2.2.2",
